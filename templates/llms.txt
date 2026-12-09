@@ -1,0 +1,14 @@
+# Your Product Name
+
+> Plain-English one-sentence description of what your product does, who it serves, and the concrete output it delivers.
+
+## Core Documentation
+- [Homepage](https://yourdomain.com/): Main overview and interactive demo
+- [Pricing](https://yourdomain.com/pricing): Transparent tiers, limits, and refund policy
+- [Documentation](https://yourdomain.com/docs): Technical architecture, API reference, and quickstart
+- [Changelog](https://yourdomain.com/changelog): Release history and versioned milestones
+
+## Key Technical Specs
+- Supported formats / platforms: list concrete inputs and outputs
+- Data handling: summarize privacy and retention terms plainly
+- Contact: support@yourdomain.com
