@@ -153,7 +153,7 @@ Further reading: [Why Your Site Ranks on Google but Disappears in ChatGPT and Pe
 
 A neutral overview of web tools for testing AI crawler access, citation gaps, and answer-engine brand share of voice:
 
-- [CitedPulse](https://citedpulse.com) — Free 15-second no-signup GEO audit covering non-JS AI crawler readiness, SSR visibility, schema consistency, and multi-engine citation checks; includes standalone free tools such as the [AI Crawler Checker](https://citedpulse.com/tools/ai-crawler-checker) and [Site Ranking Checker](https://citedpulse.com/site-ranking-checker). *(Maintained by Northbeam Labs, maintainers of this repository.)*
+- [CitedPulse](https://citedpulse.com) (`v2.0 · Dec 2026`) — Free 10-second no-signup GEO audit covering 7-crawler non-JS `robots.txt` + `/llms.txt` readiness, SSR visibility, schema consistency, and multi-engine citation checks; includes the free 2-second [AI Crawler Checker](https://citedpulse.com/tools/ai-crawler-checker), public [2026 Indie SaaS AI Visibility Leaderboard](https://citedpulse.com/leaderboard), and transparent no-subscription options ($9 7-Day Pass / $49 one-time Executive GEO Deep Audit vs. $200–$300+/mo enterprise suites; [pricing](https://citedpulse.com/pricing), [changelog](https://citedpulse.com/changelog)). *(Maintained by Northbeam Labs, maintainers of this repository.)*
 - [Otterly.AI](https://otterly.ai/) — Commercial AI search monitoring and prompt tracking across ChatGPT, Perplexity, and Google AI Overviews.
 - [Peec AI](https://peec.ai/) — Brand visibility and citation analytics platform for marketing teams tracking LLM recommendations.
 - [Profound](https://www.tryprofound.com/) — Enterprise answer-engine analytics and AI crawler log intelligence platform.
