@@ -146,6 +146,7 @@ Further reading: [Why Your Site Ranks on Google but Disappears in ChatGPT and Pe
 - [AnswerDotAI/llms-txt](https://github.com/AnswerDotAI/llms-txt) — CLI utilities for parsing and validating `/llms.txt` files.
 - [northbeam-dev/ai-song-checker-cli](https://github.com/northbeam-dev/ai-song-checker-cli) — Example zero-dependency CLI & transparent methodology repo demonstrating off-site GitHub entity corroboration for audio forensics.
 - [northbeam-dev/floorplan-dxf-kit](https://github.com/northbeam-dev/floorplan-dxf-kit) — Example open-source CAD/DXF utility demonstrating developer-first documentation and structured tool discovery.
+- [Akii: SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - MIT-licensed Claude Code plugin for technical SEO and AI search audits, including JSON-LD generation, `llms.txt` creation, and link checks.
 
 ---
 
